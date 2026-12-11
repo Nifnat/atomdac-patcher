@@ -1,0 +1,19 @@
+[project]
+name = "atomdac-patcher"
+version = "1.0.0"
+description = "Patch your own JDS Labs Atom DAC+ v2.x firmware: S/PDIF DPLL bandwidth and a USB reconnect fix"
+readme = "README.md"
+license = {text = "GPL-3.0-only"}
+requires-python = ">=3.8"
+dependencies = []
+classifiers = ["License :: OSI Approved :: GNU General Public License v3 (GPLv3)"]
+
+[project.scripts]
+atomdac-patcher = "atomdac_patcher.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["atomdac_patcher"]

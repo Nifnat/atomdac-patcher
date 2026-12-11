@@ -1,0 +1,11 @@
+# Never commit firmware: bring your own.
+*.bin
+*.zip
+*.ram
+firmware/*
+!firmware/README.md
+out/
+
+__pycache__/
+*.egg-info/
+.venv/
